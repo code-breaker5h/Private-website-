@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Snehal ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Overlay -->
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-particles" id="loginParticles"></div>
+        <div class="login-container">
+            <div class="login-heart-glow"></div>
+            <div class="login-box">
+                <div class="login-header">
+                    <div class="login-heart-icon">💕</div>
+                    <h1>Login If You Want To Enter</h1>
+                    <p class="login-hint">Email and Password would be provided by Naman</p>
+                </div>
+                <form id="loginForm" class="login-form">
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        <span class="input-icon">💌</span>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        <span class="input-icon">🔐</span>
+                    </div>
+                    <button type="submit" class="login-btn">
+                        <span>Enter Our World</span>
+                        <span class="btn-hearts">❤️</span>
+                    </button>
+                    <p class="error-message" id="errorMessage"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content (hidden until login) -->
+    <div class="main-content" id="mainContent">
+        <!-- Floating Hearts Background -->
+        <div class="floating-hearts" id="floatingHearts"></div>
+        
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="heart-pulse">❤️</div>
+            <h1 class="title animate-fadeIn">For My Beautiful</h1>
+            <h2 class="name animate-fadeIn">Snehal</h2>
+            <p class="subtitle animate-fadeIn">Every moment with you is a treasure</p>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="mouse"></div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Our Beautiful Moments</h2>
+        <div class="timeline">
+            <!-- Moment 1 -->
+            <div class="moment-card left" data-aos="fade-right">
+                <div class="moment-image">
+                    <img src="WhatsApp Image 2026-02-22 at 10.33.07 PM (1).jpeg" alt="Our First Call" class="moment-photo">
+                </div>
+                <div class="moment-content">
+                    <div class="date">17th January, 2023</div>
+                    <h3>Our First Call Together</h3>
+                    <p>The day your voice first touched my heart through the phone. Every word you spoke became a melody I never wanted to end.</p>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+
+            <!-- Moment 2 -->
+            <div class="moment-card right" data-aos="fade-left">
+                <div class="moment-image">
+                    <img src="WhatsApp Image 2026-02-22 at 10.33.06 PM (2).jpeg" alt="First Meeting" class="moment-photo">
+                </div>
+                <div class="moment-content">
+                    <div class="date">30th January, 2023</div>
+                    <h3>The Day We First Met</h3>
+                    <p>Outside, under the sky, our eyes met for the first time. That moment changed everything. You walked into my life like a beautiful dream.</p>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+
+            <!-- Moment 3 -->
+            <div class="moment-card left" data-aos="fade-right">
+                <div class="moment-image">
+                    <div class="photo-placeholder coming-soon">
+                        <span>💋</span>
+                        <p>Coming Soon</p>
+                    </div>
+                </div>
+                <div class="moment-content">
+                    <div class="date">13th February, 2023</div>
+                    <h3>Our First Kiss</h3>
+                    <p>A gentle kiss on your cheeks, my heart racing, your smile so beautiful. That moment is forever etched in my soul.</p>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+
+            <!-- Moment 4 -->
+            <div class="moment-card right" data-aos="fade-left">
+                <div class="moment-image">
+                    <img src="WhatsApp Image 2026-02-22 at 10.33.05 PM.jpeg" alt="First Photo Together" class="moment-photo">
+                </div>
+                <div class="moment-content">
+                    <div class="date">5th March, 2023</div>
+                    <h3>Our First Photo Together</h3>
+                    <p>Capturing our love in a frame, freezing this perfect moment forever. Every time I look at it, I fall in love with you all over again.</p>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+
+            <!-- Moment 5 -->
+            <div class="moment-card left" data-aos="fade-right">
+                <div class="moment-image">
+                    <img src="WhatsApp Image 2026-02-22 at 10.33.07 PM (2).jpeg" alt="First Flowers" class="moment-photo">
+                </div>
+                <div class="moment-content">
+                    <div class="date">21st April, 2023</div>
+                    <h3>First Flowers We Exchanged</h3>
+                    <p>Flowers bloom and fade, but the love we exchanged that day will blossom forever in our hearts.</p>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Messages Section -->
+    <section class="love-messages" id="messages">
+        <h2 class="section-title">My Heart Speaks For You</h2>
+        <p class="section-subtitle">Click on the hearts and listen to my words</p>
+        
+        <div class="hearts-container">
+            <button class="heart-btn" data-message="You thought you were hard to love snehal, but I think you were never loved with patience">
+                <span class="heart-icon">❤️</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="I touched you once snehal and I'm carrying the fire from years..">
+                <span class="heart-icon">💖</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="Darling, I'll break every single rule the world sets, just to keep you mine">
+                <span class="heart-icon">💗</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="I don't just want your body snehal. I want your breath, your sleep, your silence, your sins, everything you don't give to anyone">
+                <span class="heart-icon">💓</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="Maybe heaven is just your head on my chest at midnight">
+                <span class="heart-icon">💝</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="I don't want to heal from you. I want to bleed beautifully">
+                <span class="heart-icon">💘</span>
+                <span class="heart-glow"></span>
+            </button>
+            <button class="heart-btn" data-message="I won't just kiss you darling, I'll write entire stories on your skin with my lips">
+                <span class="heart-icon">❣️</span>
+                <span class="heart-glow"></span>
+            </button>
+        </div>
+
+        <!-- Message Display -->
+        <div class="message-display" id="messageDisplay">
+            <div class="message-box">
+                <div class="message-hearts"></div>
+                <p class="message-text" id="messageText"></p>
+                <span class="message-signature">- Naman</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section class="love-letter" id="letter">
+        <div class="letter-container">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="letter-content">
+                    <h3>My Dearest Snehal,</h3>
+                    <p>
+                        From the moment I first heard your voice on that call, I knew my life was about to change forever. 
+                        When I finally saw you, when our eyes met for the first time outside that day, 
+                        I felt like the universe had aligned just for us.
+                    </p>
+                    <p>
+                        Every moment since then has been a beautiful chapter in our love story. 
+                        The way you smile, the way you laugh, the way you make even ordinary moments extraordinary - 
+                        you are my everything.
+                    </p>
+                    <p>
+                        I promise to love you with all my heart, to be patient with you always, 
+                        and to make every single day feel as special as our first day together.
+                    </p>
+                    <p class="signature">Forever Yours,<br><span>Naman</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter-section" id="counter">
+        <h2 class="section-title">Our Love Story</h2>
+        <div class="counter-container">
+            <div class="counter-item">
+                <span class="counter-number" data-target="1119">0</span>
+                <span class="counter-label">Days Together</span>
+            </div>
+            <div class="counter-item">
+                <span class="counter-number" data-target="26856">0</span>
+                <span class="counter-label">Hours of Love</span>
+            </div>
+            <div class="counter-item">
+                <span class="counter-number" data-target="1000000">0</span>
+                <span class="counter-label">Reasons I Love You</span>
+            </div>
+            <div class="counter-item">
+                <span class="counter-number" data-target="1">0</span>
+                <span class="counter-label">Soulmate</span>
+            </div>
+        </div>
+        <p class="counter-note">Since 30th January, 2023 ❤️</p>
+    </section>
+
+    <!-- Final Section -->
+    <section class="final-section" id="final">
+        <div class="final-content">
+            <div class="big-heart">❤️</div>
+            <h2>I Love You, Snehal</h2>
+            <p>Today, Tomorrow, and Forever</p>
+            <div class="infinity">∞</div>
+        </div>
+    </section>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    </div><!-- End Main Content -->
+
+    <script src="script.js"></script>
+</body>
+</html>
